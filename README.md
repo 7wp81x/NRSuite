@@ -7,7 +7,7 @@
 
 Turn a $3 ESP32 into a wireless research toolkit for Termux. No root required.
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 ![Platform](https://img.shields.io/badge/platform-Android%20%2F%20Termux-green.svg)
 ![ESP32](https://img.shields.io/badge/chip-ESP32--C3%20%7C%20S3%20%7C%20S2-orange.svg)
 ![No Root](https://img.shields.io/badge/root-not%20required-brightgreen.svg)
@@ -145,4 +145,4 @@ Sending deauthentication frames disrupts connectivity for affected clients. Do n
 
 ## License
 
-MIT - see [`LICENSE`](LICENSE)
+GPL-3.0 - see [`LICENSE`](LICENSE)
